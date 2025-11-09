@@ -8,7 +8,7 @@ import '../features/home/home_screen.dart';
 import '../features/products/products_screen.dart';
 // import '../features/shop/shop_screen.dart';
 // import '../features/community/community_screen.dart';
-// import '../features/care/care_screen.dart';
+import '../features/care/care_screen.dart';
 
 class AppRoutes {
   // Named route constants
@@ -32,6 +32,6 @@ class AppRoutes {
     products: (context) => const ProductsScreen(),
     // shop: (context) => const ShopScreen(),
     // community: (context) => const CommunityScreen(),
-    // care: (context) => const CareScreen(),
+    care: (context) => const CareScreen(),
   };
 }

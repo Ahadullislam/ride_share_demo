@@ -18,7 +18,6 @@ class TConnectApp extends StatelessWidget {
         scaffoldBackgroundColor: Colors.white,
         useMaterial3: true,
       ),
-      // Set initial screen
       initialRoute: AppRoutes.splash,
       routes: AppRoutes.routes,
     );

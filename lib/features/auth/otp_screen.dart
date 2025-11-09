@@ -163,9 +163,7 @@ class _OTPScreenState extends State<OTPScreen> {
                   ),
                 ],
               ),
-
-              const Spacer(),
-
+              const SizedBox(height: 30),
               SizedBox(
                 width: double.infinity,
                 child: ElevatedButton(
@@ -181,7 +179,7 @@ class _OTPScreenState extends State<OTPScreen> {
                   },//_allBoxesFilled() ? _submitOtp : null,
                   child: const Text(
                     'Verify & Proceed',
-                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+                    style: TextStyle(fontSize: 16,color: Colors.white, fontWeight: FontWeight.w600),
                   ),
                 ),
               ),
