@@ -23,12 +23,6 @@ class _HomeScreenState extends State<HomeScreen> {
                 height: 200,
                 decoration: BoxDecoration(
                   color: Color(0XFF584CF4),
-                  // borderRadius: BorderRadius.only(
-                  //   bottomLeft: Radius.circular(20),
-                  //   bottomRight: Radius.circular(20),
-                  //   topLeft: Radius.circular(20),
-                  //   topRight: Radius.circular(20),
-                  // )
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
@@ -61,7 +55,9 @@ class _HomeScreenState extends State<HomeScreen> {
               ListTile(
                 leading: Icon(Icons.shopping_cart),
                 title: Text("Products"),
-                onTap: () {},
+                onTap: () {
+                  Navigator.pushNamed(context, '/products');
+                },
               ),
               ListTile(
                 leading: Icon(Icons.shop),
